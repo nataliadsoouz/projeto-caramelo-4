@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<!--
+  Experiência Prática I
+  Tema: Plataforma ONG
+  Nome: Projeto Caramelo
+  Descrição: Página de transparência e gráficos de prestação de contas.
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transparência | Projeto Caramelo</title>
+  <meta name="description" content="Acompanhe a transparência financeira e os resultados das ações do Projeto Caramelo.">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header role="banner" aria-label="Cabeçalho da transparência">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="10" fill="#fbbf24"/>
+    </svg>
+    <h1>Projeto Caramelo</h1>
+  </div>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menu de navegação">
+  <span class="nav-toggle-bar"></span>
+  <span class="nav-toggle-bar"></span>
+  <span class="nav-toggle-bar"></span>
+</button>
+<div class="header-actions" aria-label="Ajustes de acessibilidade de cor">
+  <button class="theme-toggle" type="button" data-theme-toggle="dark" aria-pressed="false">
+    🌙 Modo escuro
+  </button>
+  <button class="theme-toggle" type="button" data-theme-toggle="contrast" aria-pressed="false">
+    🌓 Alto contraste
+  </button>
+</div>
+  <nav role="navigation" aria-label="Menu principal">
+    <ul class="menu">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="voluntariado.html">Voluntariado</a></li>
+      <li><a href="doacoes.html">Doações</a></li>
+      <li><a href="transparencia.html" aria-current="page">Transparência</a></li>
+      <li><a href="contato.html">Contato</a></li>
+<li class="has-submenu">
+  <button class="submenu-toggle" type="button" aria-expanded="false">
+    A ONG
+  </button>
+  <ul class="submenu">
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="projetos.html">Projetos</a></li>
+    <li><a href="voluntariado.html">Voluntariado</a></li>
+  </ul>
+</li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="conteudo" tabindex="-1" class="layout-padrao">
+
+  <section class="card">
+    <h2>Prestação de Contas 💰</h2>
+    <p>
+      A transparência é um dos pilares do <strong>Projeto Caramelo</strong>.  
+      Aqui você pode acompanhar como as doações são aplicadas e o impacto que geram.
+    </p>
+    <p>
+      Nossos relatórios são atualizados mensalmente e auditados por voluntários especializados em gestão financeira.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Distribuição de Recursos por Projeto (Pizza)</h2>
+    <canvas id="graficoPizza" width="400" height="300" aria-label="Gráfico de pizza com a distribuição dos recursos" role="img"></canvas>
+    <p><small>Exemplo: 40% Resgates, 25% Alimentação, 20% Saúde, 15% Educação.</small></p>
+  </section>
+
+  <section class="card">
+    <h2>Evolução de Voluntários (Linha)</h2>
+    <canvas id="graficoLinha" width="400" height="300" aria-label="Gráfico de linha mostrando o crescimento do número de voluntários" role="img"></canvas>
+    <p><small>Exemplo: crescimento mensal de voluntários de janeiro a julho.</small></p>
+  </section>
+
+  <section class="card">
+    <h2>Impacto Social por Região (Barras)</h2>
+    <canvas id="graficoBarras" width="400" height="300" aria-label="Gráfico de barras com o impacto das ações em diferentes regiões" role="img"></canvas>
+    <p><small>Exemplo: regiões Norte, Sul, Leste e Oeste da Ilha.</small></p>
+  </section>
+
+  <section class="card">
+    <h2>Relatórios Anuais 📂</h2>
+    <ul>
+      <li><a href="#">Relatório de Atividades 2023 (PDF)</a></li>
+      <li><a href="#">Prestação de Contas 2023 (PDF)</a></li>
+      <li><a href="#">Planejamento 2025 (PDF)</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer role="contentinfo">
+  <p>&copy; 2025 Projeto Caramelo — Todos os direitos reservados.</p>
+</footer>
+
+<script src="js/scripts.js" defer></script>
+</body>
+</html>

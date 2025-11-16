@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<!--
+  Experiência Prática I
+  Tema: Plataforma ONG
+  Nome: Projeto Caramelo
+  Descrição: Página de doações e campanhas de arrecadação.
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doações | Projeto Caramelo</title>
+  <meta name="description" content="Contribua com o Projeto Caramelo e ajude a salvar vidas de cães, gatos e famílias em vulnerabilidade.">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header role="banner" aria-label="Cabeçalho de doações">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#fbbf24"/></svg>
+    <h1>Projeto Caramelo</h1>
+  </div>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menu de navegação">
+  <span class="nav-toggle-bar"></span>
+  <span class="nav-toggle-bar"></span>
+  <span class="nav-toggle-bar"></span>
+</button>
+<div class="header-actions" aria-label="Ajustes de acessibilidade de cor">
+  <button class="theme-toggle" type="button" data-theme-toggle="dark" aria-pressed="false">
+    🌙 Modo escuro
+  </button>
+  <button class="theme-toggle" type="button" data-theme-toggle="contrast" aria-pressed="false">
+    🌓 Alto contraste
+  </button>
+</div>
+  <nav role="navigation" aria-label="Menu principal">
+    <ul class="menu">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="voluntariado.html">Voluntariado</a></li>
+      <li><a href="doacoes.html" aria-current="page">Doações</a></li>
+      <li><a href="transparencia.html">Transparência</a></li>
+      <li><a href="contato.html">Contato</a></li>
+<li class="has-submenu">
+  <button class="submenu-toggle" type="button" aria-expanded="false">
+    A ONG
+  </button>
+  <ul class="submenu">
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="projetos.html">Projetos</a></li>
+    <li><a href="voluntariado.html">Voluntariado</a></li>
+  </ul>
+</li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="conteudo" tabindex="-1" class="layout-padrao">
+
+  <section class="card">
+    <h2>Campanha de Arrecadação 🐕</h2>
+    <p>
+      A cada mês, o Projeto Caramelo realiza campanhas de arrecadação para cobrir despesas com ração, medicamentos e castrações.  
+      Nossa meta atual é arrecadar <strong>R$ 20.000</strong> até o fim do mês!
+    </p>
+
+    <p>Progresso da campanha:</p>
+    <progress id="meta" max="100" value="65">65%</progress>
+    <p><strong>65% arrecadado</strong> — com sua ajuda, chegamos lá! 💛</p>
+  </section>
+
+  <section class="card">
+    <h2>Faça sua Doação</h2>
+    <p>
+      Toda contribuição faz diferença! Preencha o formulário abaixo e ajude a transformar vidas.
+    </p>
+
+    <form data-validate="consistencia">
+      <label for="nomeD">Nome completo:</label>
+      <input id="nomeD" name="nome" type="text" required>
+
+      <label for="emailD">E-mail:</label>
+      <input id="emailD" name="email" type="email" required>
+
+      <label for="valor">Valor da doação (R$):</label>
+      <input id="valor" name="valor" type="number" min="5" step="5" required>
+
+      <label for="forma">Forma de pagamento:</label>
+      <select id="forma" name="forma" required>
+        <option value="">Selecione</option>
+        <option value="pix">PIX</option>
+        <option value="cartao">Cartão de crédito</option>
+        <option value="boleto">Boleto bancário</option>
+      </select>
+
+      <label for="msg">Mensagem (opcional):</label>
+      <textarea id="msg" name="mensagem" rows="4" placeholder="Deixe uma mensagem de carinho para a equipe Caramelo ❤️"></textarea>
+
+      <button type="submit">Enviar Doação</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Outras Formas de Ajudar</h2>
+    <ul>
+      <li>Doe ração, cobertores e medicamentos diretamente em nosso abrigo;</li>
+      <li>Apadrinhe um animal em recuperação;</li>
+      <li>Compartilhe nossas campanhas nas redes sociais.</li>
+    </ul>
+  </section>
+
+
+<div id="modal-doacoes" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-doacoes-titulo" hidden>
+  <div class="modal__backdrop" data-modal-close></div>
+  <div class="modal__content">
+    <h2 id="modal-doacoes-titulo">Transparência nas Doações</h2>
+    <p>Todo valor arrecadado é direcionado para cuidados veterinários, alimentação, abrigo e ações educativas da ONG.</p>
+    <p>Esta janela é apenas demonstrativa para a disciplina, simulando um componente de modal acessível.</p>
+    <button type="button" class="btn-primary" data-modal-close>Fechar</button>
+  </div>
+</div>
+
+
+</main>
+
+<footer role="contentinfo">
+  <p>&copy; 2025 Projeto Caramelo — Todos os direitos reservados.</p>
+</footer>
+
+<script src="js/scripts.js" defer></script>
+</body>
+</html>
